@@ -149,7 +149,7 @@ nav.pagination {
 .field {
     border-bottom:1px solid var(--border-color);
     width:100%;
-    overflow: auto;
+    display: flow-root;
     padding: $spacing-unit 0;
 
     input, input[type=text], select {

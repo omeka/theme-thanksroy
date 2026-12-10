@@ -384,11 +384,6 @@ template {
     box-sizing: border-box;
   }
 
-  :focus {
-    position: relative;
-    z-index: 1;
-  }
-
   body {
     font-family: "PT Serif", Times, serif;
     word-break: break-word;
@@ -1381,6 +1376,10 @@ button,
     align-items: center;
     justify-content: center;
   }
+  #search-container button:focus {
+    position: relative;
+    z-index: 1;
+  }
   #search-container .button .icon:after {
     font-family: "Font Awesome 5 Free";
     text-indent: 0;
@@ -1399,7 +1398,6 @@ button,
 @media screen {
   #advanced-form {
     background-color: var(--white);
-    overflow: auto;
     clear: both;
     position: absolute;
     top: 30px;
@@ -1556,7 +1554,7 @@ button,
 }
 @media screen {
   #itemfiles {
-    overflow: auto;
+    display: flow-root;
   }
   #itemfiles:after {
     content: "";
@@ -1937,7 +1935,7 @@ input[type=button] {
   .field {
     border-bottom: 1px solid var(--border-color);
     width: 100%;
-    overflow: auto;
+    display: flow-root;
     padding: 1em 0;
   }
   .field input, .field input[type=text], .field select {

@@ -30,11 +30,6 @@
 
 * { box-sizing: border-box; }
 
-:focus {
-    position: relative;
-    z-index: 1;
-}
-
 body {
     font-family: "PT Serif", Times, serif;
     word-break: break-word;
@@ -936,6 +931,11 @@ nav.pagination:nth-of-type(3) ul, #content > .pagination:nth-of-type(2) {
         justify-content: center;
     }
 
+    button:focus {
+        position: relative;
+        z-index: 1;
+    }
+
     .button .icon:after {
         font-family: "Font Awesome 5 Free";
         text-indent: 0;
@@ -956,7 +956,6 @@ nav.pagination:nth-of-type(3) ul, #content > .pagination:nth-of-type(2) {
 
 #advanced-form {
     background-color: var(--white);
-    overflow: auto;
     clear: both;
     position: absolute;
     top: 30px;
@@ -1096,7 +1095,7 @@ nav.pagination:nth-of-type(3) ul, #content > .pagination:nth-of-type(2) {
 .items-list li {border-bottom:1px solid var(--border-color); margin-bottom:1.33333em;}
 
 #itemfiles {
-    overflow: auto;
+    display: flow-root;
     &:after {
         content: "";
         display: block;
