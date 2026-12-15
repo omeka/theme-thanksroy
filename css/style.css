@@ -1786,6 +1786,11 @@ input[type=button] {
   }
 }
 @media screen {
+  #geolocation-browse {
+    width: 100%;
+  }
+}
+@media screen {
   .geolocation-item-links li.current,
 #map-links li.current {
     background: transparent;
